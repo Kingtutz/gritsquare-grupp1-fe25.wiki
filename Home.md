@@ -38,8 +38,7 @@ Users can log in, write posts that appear as flowers in a shared garden, drag th
 git clone https://github.com/gritsquare-grupp1-fe25/your-repo.git
 
 # 2. Open index.html in a browser, or use a local dev server
-# e.g. with VS Code Live Server or:
-npx serve .
+
 ```
 
 > **Note:** Firebase config lives in `js/firebase/` — make sure environment keys are set before running.
@@ -97,6 +96,8 @@ For a full breakdown of data paths and object shapes, see the [Firebase Data Mod
 ## Roadmap
 
 - [x] Mobile responsive layout
+- [ ] Be able to respond to posts
+- [ ] Be able to Like / dislike posts
 - [ ] Notifications when someone likes your post
 - [ ] Seasonal themes (winter garden, autumn garden)
 - [ ] Admin panel for moderation
