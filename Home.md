@@ -29,6 +29,7 @@ Users can log in, write posts that appear as flowers in a shared garden, drag th
 | Login / Sign-up | Full user authentication flow | Mohsen |
 | Message form | Working post submission form | [jackgustafsson](https://github.com/jackgustafsson) *(external)* |
 | Profanity filter | Censoring of profane words before posts are saved | [mohammed-alpha91](https://github.com/mohammed-alpha91) *(external)* |
+| Terms on entering the site | Added a pop up with tearms you have to accept | [Sayed](https://github.com/syedzarak3238) *(external)* |
 
 ---
 
