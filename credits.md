@@ -1,4 +1,4 @@
-# External Contributions
+# Credits!
 
 Big thanks to contributors from outside the group:
 
