@@ -23,6 +23,7 @@ Users can log in, write posts that appear as flowers in a shared garden, drag th
 | Feature | Description | Added by |
 |---|---|---|
 | Moving clouds | Animated clouds drifting across the garden background | [Charlie](https://github.com/Kingtutz) |
+|---|
 | Spawn animals | Be able to spawn in animated animals the run across the garden background (click on them to make them disapere) | [Charlie](https://github.com/Kingtutz) |
 | Cabin Hub | Personal dashboard — view your own posts and liked posts | [David](https://github.com/Davve420)  |
 | Firebase integration | Realtime Database + Authentication wired up throughout the app | [Isak](https://github.com/Isakgit24)  |
