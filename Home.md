@@ -99,9 +99,9 @@ For a full breakdown of data paths and object shapes, see the [Firebase Data Mod
 ## Roadmap
 
 - [x] Mobile responsive layout
-- [ ] Be able to respond to posts
-- [ ] Be able to Like / dislike posts
-- [ ] Notifications when someone likes your post
+- [x] Be able to respond to posts
+- [x] Be able to Like / dislike posts
+- [x] Notifications when someone likes your post
 - [ ] Seasonal themes (winter garden, autumn garden)
 - [ ] Admin panel for moderation
 
