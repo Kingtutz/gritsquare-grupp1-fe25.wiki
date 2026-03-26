@@ -12,11 +12,18 @@ Users can log in, write posts that appear as flowers in a shared garden, drag th
 - [Getting Started](Getting-Started)
 - [Project Structure](Project-Structure)
 - [Firebase Structure](Firebase-Structure)
-- [Team](Team)
 - [External Contributions](External-Contributions)
-- [Firebase Overview](Firebase-Overview)
 - [Roadmap](Roadmap)
 
 ---
+## The main team!
+
+| Name | GitHub | Role |
+|---|---|---|
+| Charlie | [Charlie](https://github.com/Kingtutz) | Group leader |
+| David | [David](https://github.com/Davve420) | Designer |
+| Isak | [Isak](https://github.com/Isakgit24) | Scripter |
+| Mohsen | [Mohsen](https://github.com/Mohsen-Heidari-123) | Html typer |
+
 
 *Last updated: March 2026*
