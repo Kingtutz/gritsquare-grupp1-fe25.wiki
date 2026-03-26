@@ -22,12 +22,11 @@ Users can log in, write posts that appear as flowers in a shared garden, drag th
 
 | Feature | Description | Added by |
 |---|---|---|
-| Moving clouds | Animated clouds drifting across the garden background | [Charlie](https://github.com/Kingtutz) |
-|---|
-| Spawn animals | Be able to spawn in animated animals the run across the garden background (click on them to make them disapere) | [Charlie](https://github.com/Kingtutz) |
-| Cabin Hub | Personal dashboard — view your own posts and liked posts | [David](https://github.com/Davve420)  |
-| Firebase integration | Realtime Database + Authentication wired up throughout the app | [Isak](https://github.com/Isakgit24)  |
-| Login / Sign-up | Full user authentication flow | [Mohsen](https://github.com/Mohsen-Heidari-123) |
+| Moving clouds | Animated clouds drifting across the garden background<br>![Clouds animation](img/gifs/clouds.gif) | [Charlie](https://github.com/Kingtutz) |
+| Spawn animals | Be able to spawn in animated animals the run across the garden background (click on them to make them disapere)<br>![spawnanimals](img/gifs/spawnanimals.gif) | [Charlie](https://github.com/Kingtutz) |
+| Cabin Hub | Personal dashboard — view your own posts and liked posts<br>![cabinhub](img/gifs/cabinhub.gif) | [David](https://github.com/Davve420)  |
+| Firebase integration | Realtime Database + Authentication wired up throughout the app <br>![Firebase setup](img/img/firebase.png) | [Isak](https://github.com/Isakgit24)  |
+| Login / Sign-up | Full user authentication flow<br>![Login](img/gifs/login.gif) | [Mohsen](https://github.com/Mohsen-Heidari-123) |
 | Message form | Working post submission form | [jackgustafsson](https://github.com/jackgustafsson) *(external)* |
 | Profanity filter | Censoring of profane words before posts are saved | [mohammed-alpha91](https://github.com/mohammed-alpha91) *(external)* |
 | Terms on entering the site | Added a pop up with tearms you have to accept | [Zarak](https://github.com/syedzarak3238) *(external)* |
