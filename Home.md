@@ -67,10 +67,10 @@ git clone https://github.com/gritsquare-grupp1-fe25/your-repo.git
 
 | Name | GitHub |
 |---|---|
-| Charlie | — |
-| David | — |
-| Isak | — |
-| Mohsen | — |
+| Charlie | [Charlie](https://github.com/Kingtutz)  |
+| David | [David](https://github.com/Davve420) |
+| Isak | [Isak](https://github.com/Isakgit24) |
+| Mohsen | [Mohsen](https://github.com/Mohsen-Heidari-123) |
 
 ---
 
