@@ -1,4 +1,3 @@
-# Getting Started
 
 ```bash
 # 1. Clone the repo
