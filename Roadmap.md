@@ -1,4 +1,3 @@
-# Roadmap
 
 - [x] Mobile responsive layout
 - [x] Be able to respond to posts
