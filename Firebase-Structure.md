@@ -1,5 +1,4 @@
-# Firebase Structure
-## This is how our firebase is built up!
+## This is how our Firebase is built up!
 ```
 /
 |-- messages/     # A group of messages that are saved under ids
